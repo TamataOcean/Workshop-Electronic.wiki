@@ -1,6 +1,6 @@
 # Writing service script
 
-### Configuration to : [config.json](https://github.com/TamataOcean/Workshop-Electronic/blob/master/RasPi/config.json)
+### Config : [config.json](https://github.com/TamataOcean/Workshop-Electronic/blob/master/RasPi/config.json)
 
 ### Into : [save_data.js](https://github.com/TamataOcean/Workshop-Electronic/blob/master/RasPi/save_data.js)
 
