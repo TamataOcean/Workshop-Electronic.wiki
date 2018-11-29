@@ -79,5 +79,5 @@ InfluxDB shell version: 1.4.2
  
 ### Testing  
  
-Connected to http://172.24.1.1:3000 
+Connected to http://172.24.1.1:3000  
 Password admin/admin
