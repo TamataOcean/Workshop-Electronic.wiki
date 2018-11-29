@@ -1,4 +1,4 @@
-# Writing service script for Spiru
+# Writing service script
 ## Into : /lib/systemd/system create a file "yourservice.service" : 
 
      [Unit]
