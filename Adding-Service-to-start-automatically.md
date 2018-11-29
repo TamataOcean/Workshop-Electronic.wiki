@@ -13,7 +13,7 @@
       WantedBy=multi-user.target
 
 ## Declare service  
-      sudo systemctl enable tamata_spiru.service  
+      sudo systemctl enable yourservice.service  
 
 ## Start service  
-      sudo systemctl start tamata_spiru.service  
+      sudo systemctl start yourservice.service  
