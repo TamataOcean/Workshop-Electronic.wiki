@@ -6,7 +6,7 @@ get Arduino App : [arduino.cc](https://www.arduino.cc/en/Main/Software)
 ArduinoBoard get Red, Green, Blue data from Spirulina Color
 
 ###Arduino Software config 
->   
+>   [Installing Tools to push SPIFF](https://github.com/esp8266/arduino-esp8266fs-plugin)
 
 #### Menu-Tools 
 >   --> Prog AVRISP mkII  
