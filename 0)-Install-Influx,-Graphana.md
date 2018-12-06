@@ -1,8 +1,7 @@
 # InfluxDB database
 Procedure used on Raspberry pi3 ( Stretch ) : [Install InfluxDB](https://www.circuits.dk/install-grafana-influxdb-raspberry/)  
 
-### Install   
-[ procedure ](https://projetsdiy.fr/tutoriel-influxdb-installation-configuration-macos/)
+### Install ( [ procedure ](https://projetsdiy.fr/tutoriel-influxdb-installation-configuration-macos/) )
 >      echo "deb https://repos.influxdata.com/debian jessie stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
 >      sudo apt-get update
 
