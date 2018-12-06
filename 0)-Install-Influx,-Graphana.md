@@ -1,11 +1,10 @@
-
 # InfluxDB database
 Procedure used on Raspberry pi3 ( Stretch ) : [Install InfluxDB](https://www.circuits.dk/install-grafana-influxdb-raspberry/)  
 
 ### Install   
->      curl -sL https://repos.influxdata.com/influxdb.key | sudo apt-key add -source /etc/os-release
->      test $VERSION_ID = "8" && echo "deb https://repos.influxdata.com/debian stretch stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
->      sudo apt-get update && sudo apt-get install influxdb
+[ procedure ](https://projetsdiy.fr/tutoriel-influxdb-installation-configuration-macos/)
+>      echo "deb https://repos.influxdata.com/debian jessie stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
+>      sudo apt-get update
 
 ### Launch  
 >      sudo service influxdb start
@@ -79,5 +78,4 @@ InfluxDB shell version: 1.4.2
  
 ### Testing  
  
-Connected to http://172.24.1.1:3000  
-Password admin/admin
+
